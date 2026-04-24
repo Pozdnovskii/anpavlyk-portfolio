@@ -11,7 +11,7 @@ import Portrait from "../assets/images/svg/portrait.svg";
 import Blob from "../assets/images/svg/blob.svg";
 import Crown from "../assets/images/svg/crown.svg";
 import Rhomb from "../assets/images/svg/rhomb.svg";
-import About from "../assets/images/svg/about.svg";
+// import About from "../assets/images/svg/about.svg";
 
 import { YouTube } from "@astro-community/astro-embed-youtube";
 import TestimonialsList from "../components/TestimonialsList.astro";
@@ -160,25 +160,27 @@ const schema = {
           combines empathy with an iterative design process to create thoughtful
           and enjoyable user experiences.
         </p>
-        <p>
+        <!-- <p>
           I work with business analysts to understand requirements, engineers to
           ensure feasibility, and QA&nbsp;teams to catch edge cases early. This
           teamwork results in innovative solutions that align with both user
           needs and business objectives.
-        </p>
-        <About
+        </p> -->
+        <!-- <About
           aria-hidden="true"
           stroke="currentColor"
           class="tester hidden md:h-[132%] md:absolute md:block end-0 bottom-0"
-        />
+        /> -->
       </div>
       <article class="relative bg-accent card rounded-xl" data-animation-parent>
         <h3 class="heading-s mb-10">Design process</h3>
         <p>
-          I begin with research&nbsp;&mdash; user and stakeholder interviews,
-          competitive analysis. I&nbsp;move through iterative prototyping and
-          testing, from low-fidelity sketches to interactive prototypes, using
-          AI to speed up ideation and analysis.
+          My process adapts to the project, but always starts with understanding
+          the problem. I&nbsp;use AI prototyping early to get something testable
+          in front of stakeholders before all the details are defined. From
+          there I iterate based on feedback, and stay close to developers
+          through handoff and QA to make sure what ships matches what was
+          designed.
         </p>
 
         <ProcessIcon
@@ -291,12 +293,12 @@ const schema = {
   <script>
     function initCardAnimations() {
       const motionQuery = window.matchMedia(
-        "(prefers-reduced-motion: no-preference)"
+        "(prefers-reduced-motion: no-preference)",
       );
 
       if (motionQuery.matches) {
         const supportsScrollAnimations = CSS.supports(
-          "animation-timeline: view()"
+          "animation-timeline: view()",
         );
 
         if (!supportsScrollAnimations) {
