@@ -4,7 +4,8 @@
     "title": "Improving user satisfaction through asset management app redesign",
     "tags": ["UI&UX", "Research", "Mentoring", "SaaS"],
     "cover": "../assets/images/works/asset-management-app/cover.png",
-    "coverAlt": "Redesigned asset management app showing portfolio, performance charts, and risk analysis."
+    "coverAlt": "Redesigned asset management app showing portfolio, performance charts, and risk analysis.",
+    "hidden": true
   },
   {
     "id": "mobile-trading-platform/",

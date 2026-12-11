@@ -12,6 +12,7 @@ const works = defineCollection({
       cover: image(),
       coverAlt: z.string(),
       behanceUrl: z.string().optional(),
+      hidden: z.boolean().optional(),
     }),
 });
 

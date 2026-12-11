@@ -16,7 +16,7 @@ import Rhomb from "../assets/images/svg/rhomb.svg";
 import { YouTube } from "@astro-community/astro-embed-youtube";
 import TestimonialsList from "../components/TestimonialsList.astro";
 
-const works = await getCollection("works");
+const works = await getCollection("works", ({ data }) => !data.hidden);
 
 const schema = {
   "@context": "https://schema.org",
