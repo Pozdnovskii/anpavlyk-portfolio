@@ -220,6 +220,7 @@ const enableAnalytics = import.meta.env.PUBLIC_ENABLE_ANALYTICS === "true";
       import { initMobileMenu } from "../scripts/mobile-menu";
       import { initGoUpAnimation } from "../scripts/goUpAnimation";
       import { initSVGAnimations } from "../scripts/svg-animations";
+      import "../scripts/engagement";
 
       document.addEventListener("astro:page-load", () => {
         initMobileMenu();
